@@ -2,7 +2,7 @@
 layout: page
 title: Arizona
 description: Exploring Arizona after the 2026 AAS Meeting in Phoenix.
-img: assets/img/arizona/arizona1.jpg
+img: assets/img/arizona/arizona003.jpg
 importance: 1
 category: fun
 ---
